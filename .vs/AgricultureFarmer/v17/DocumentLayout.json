@@ -1,0 +1,225 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|c:\\users\\nilesh\\onedrive\\desktop\\full stack developer\\agriculture\\agriculturefarmer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|c:\\users\\nilesh\\onedrive\\desktop\\full stack developer\\agriculture\\agriculturefarmer\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}|",
+      "RelativeMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|solutionrelative:wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|c:\\users\\nilesh\\onedrive\\desktop\\full stack developer\\agriculture\\agriculturefarmer\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|c:\\users\\nilesh\\onedrive\\desktop\\full stack developer\\agriculture\\agriculturefarmer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|c:\\users\\nilesh\\onedrive\\desktop\\full stack developer\\agriculture\\agriculturefarmer\\views\\home\\farmerdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|solutionrelative:views\\home\\farmerdata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|c:\\users\\nilesh\\onedrive\\desktop\\full stack developer\\agriculture\\agriculturefarmer\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|c:\\users\\nilesh\\onedrive\\desktop\\full stack developer\\agriculture\\agriculturefarmer\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|solutionrelative:views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|c:\\users\\nilesh\\onedrive\\desktop\\full stack developer\\agriculture\\agriculturefarmer\\views\\home\\farmer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|solutionrelative:views\\home\\farmer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|c:\\users\\nilesh\\onedrive\\desktop\\full stack developer\\agriculture\\agriculturefarmer\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|solutionrelative:views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|c:\\users\\nilesh\\onedrive\\desktop\\full stack developer\\agriculture\\agriculturefarmer\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|c:\\users\\nilesh\\onedrive\\desktop\\full stack developer\\agriculture\\agriculturefarmer\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|solutionrelative:wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|c:\\users\\nilesh\\onedrive\\desktop\\full stack developer\\agriculture\\agriculturefarmer\\wwwroot\\lib\\jquery\\dist\\jquery.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{22AAAEA8-BCE8-4998-B848-3B12821003B3}|AgricultureFarmer.csproj|solutionrelative:wwwroot\\lib\\jquery\\dist\\jquery.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAgwCEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T12:20:14.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Views\\Home\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Create.cshtml",
+              "ToolTip": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Views\\Home\\Create.cshtml",
+              "RelativeToolTip": "Views\\Home\\Create.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T10:22:44.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-10T09:40:27.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Views\\Home\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Views\\Home\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Home\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T08:42:57.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Farmer.cshtml",
+              "DocumentMoniker": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Views\\Home\\Farmer.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Farmer.cshtml",
+              "ToolTip": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Views\\Home\\Farmer.cshtml",
+              "RelativeToolTip": "Views\\Home\\Farmer.cshtml",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAJEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T08:40:30.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FarmerData.cshtml",
+              "DocumentMoniker": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Views\\Home\\FarmerData.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\FarmerData.cshtml",
+              "ToolTip": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Views\\Home\\FarmerData.cshtml",
+              "RelativeToolTip": "Views\\Home\\FarmerData.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T08:37:00.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T08:30:48.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T13:23:00.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "jquery.validate.min.js",
+              "DocumentMoniker": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+              "RelativeDocumentMoniker": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+              "ToolTip": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+              "RelativeToolTip": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-09T12:35:40.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "jquery.validate.js",
+              "DocumentMoniker": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "RelativeDocumentMoniker": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "ToolTip": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "RelativeToolTip": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-09T12:45:16.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "jquery.js",
+              "DocumentMoniker": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+              "RelativeDocumentMoniker": "wwwroot\\lib\\jquery\\dist\\jquery.js",
+              "ToolTip": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+              "RelativeToolTip": "wwwroot\\lib\\jquery\\dist\\jquery.js",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-09T12:44:31.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\NILESH\\OneDrive\\Desktop\\Full Stack Developer\\Agriculture\\AgricultureFarmer\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAIUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T12:28:58.42Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

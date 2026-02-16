@@ -1,0 +1,137 @@
+﻿@model FarmerAgriculture.Model.Farmers
+
+@{
+    ViewData["Title"] = "detailes";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    /* General Styles */
+    .card-header {
+        background-color: #007bff;
+        color: white;
+        border-radius: 10px 10px 0 0;
+        padding: 1.2rem 1.5rem;
+    }
+
+    .card-footer {
+        background-color: #f8f9fa;
+        border-radius: 0 0 10px 10px;
+        border-top: 1px solid #dee2e6;
+        padding: 1.2rem 1.5rem;
+    }
+
+    .card {
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        margin-top: 20px;
+        transition: box-shadow 0.3s ease-in-out;
+    }
+
+        .card:hover {
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+        }
+
+    .btn-custom {
+        padding: 0.8rem 1.4rem;
+        font-size: 1.1rem;
+        border-radius: 30px;
+        transition: all 0.3s ease;
+    }
+
+    .btn-warning-custom {
+        background-color: #ff9800;
+        border-color: #ff9800;
+    }
+
+        .btn-warning-custom:hover {
+            background-color: #e68900;
+            border-color: #e68900;
+        }
+
+    .btn-outline-secondary-custom {
+        padding: 0.8rem 1.4rem;
+        font-size: 1.1rem;
+        border-radius: 30px;
+        border-color: #6c757d;
+    }
+
+        .btn-outline-secondary-custom:hover {
+            background-color: #f8f9fa;
+            border-color: #6c757d;
+        }
+
+    .display-field {
+        font-weight: 500;
+        color: #495057;
+    }
+
+    .details-card-body {
+        padding: 2rem;
+    }
+
+        .details-card-body dt {
+            font-weight: 600;
+            color: #6c757d;
+        }
+
+        .details-card-body dd {
+            font-size: 1.1rem;
+            color: #343a40;
+        }
+
+</style>
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+            <!-- Card Container -->
+            <div class="card border-0 shadow-sm">
+
+                <!-- Header Section -->
+                <div class="card-header">
+                    <h4 class="mb-0"><i class="bi bi-person-lines-fill me-2"></i> 🔍Farmer Details</h4>
+                </div>
+
+                <!-- Body Section -->
+                <div class="card-body details-card-body">
+                    <dl class="row mb-0">
+                        <dt class="col-sm-4 text-secondary fw-semibold display-field">Farmer ID</dt>
+                        <dd class="col-sm-8 display-field">@Html.DisplayFor(model => model.Id)</dd>
+
+                        <dt class="col-sm-4 text-secondary fw-semibold display-field">First Name</dt>
+                        <dd class="col-sm-8 display-field">@Html.DisplayFor(model => model.FirstName)</dd>
+
+                        <dt class="col-sm-4 text-secondary fw-semibold display-field">Last Name</dt>
+                        <dd class="col-sm-8 display-field">@Html.DisplayFor(model => model.LastName)</dd>
+
+                        <dt class="col-sm-4 text-secondary fw-semibold display-field">Email</dt>
+                        <dd class="col-sm-8 display-field">@Html.DisplayFor(model => model.Email)</dd>
+
+                        <dt class="col-sm-4 text-secondary fw-semibold display-field">Address</dt>
+                        <dd class="col-sm-8 display-field">@Html.DisplayFor(model => model.Address)</dd>
+
+                        <dt class="col-sm-4 text-secondary fw-semibold display-field">Seed Number</dt>
+                        <dd class="col-sm-8 display-field">@Html.DisplayFor(model => model.FarmerSeedNo)</dd>
+
+                        <dt class="col-sm-4 text-secondary fw-semibold display-field">Phone Number</dt>
+                        <dd class="col-sm-8 display-field">@Html.DisplayFor(model => model.PhoneNumber)</dd>
+                    </dl>
+                </div>
+
+                <!-- Footer Section -->
+                <div class="card-footer d-flex justify-content-end gap-2">
+                    <a class="btn btn-warning-custom btn-custom" asp-action="Edit" asp-route-id="@Model.Id">
+                        <i class="bi bi-pencil-fill"></i> Edit
+                    </a>
+                    <a class="btn btn-outline-secondary-custom btn-custom" asp-action="Index">
+                        <i class="bi bi-arrow-left-circle"></i> Back to List
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+

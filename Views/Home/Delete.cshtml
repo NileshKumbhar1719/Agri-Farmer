@@ -1,0 +1,118 @@
+﻿@model FarmerAgriculture.Model.Farmers
+
+@{
+    ViewData["Title"] = "Delete";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    .alert-warning-custom {
+        background-color: #fff3cd;
+        border-color: #ffeeba;
+        color: #856404;
+    }
+
+    .delete-card {
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+        .delete-card:hover {
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+        }
+
+    .delete-header {
+        background-color: #f8d7da;
+        color: #721c24;
+        padding: 1rem 1.5rem;
+        border-radius: 10px 10px 0 0;
+    }
+
+    .delete-body {
+        padding: 1.5rem;
+    }
+
+    .delete-footer {
+        background-color: #f8f9fa;
+        border-top: 1px solid #dee2e6;
+        padding: 1rem;
+        border-radius: 0 0 10px 10px;
+    }
+
+    .btn-custom {
+        padding: 0.5rem 1.25rem;
+        font-size: 1rem;
+        border-radius: 30px;
+    }
+
+    .btn-danger-custom {
+        background-color: #dc3545;
+        border-color: #dc3545;
+    }
+
+        .btn-danger-custom:hover {
+            background-color: #c82333;
+            border-color: #c82333;
+        }
+</style>
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-10 col-lg-8">
+
+            <div class="delete-card">
+                <!-- Warning Alert -->
+                <div class="alert alert-warning-custom d-flex align-items-center mb-4" role="alert">
+                    <i class="bi bi-exclamation-triangle-fill me-2"></i>
+                    <div>
+                        <strong>🗑️Are you sure you want to delete this farmer?</strong>
+                    </div>
+                </div>
+
+                <!-- Card for Farmer Details -->
+                <div class="delete-header">
+                    <h4><i class="bi bi-person-x-fill me-2"></i> Delete Farmer</h4>
+                </div>
+
+                <div class="delete-body">
+                    <h5 class="text-danger mb-4">Farmer Details</h5>
+                    <dl class="row mb-0">
+                        <dt class="col-sm-4 fw-semibold text-secondary">Farmer ID</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.Id)</dd>
+
+                        <dt class="col-sm-4 fw-semibold text-secondary">First Name</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.FirstName)</dd>
+
+                        <dt class="col-sm-4 fw-semibold text-secondary">Last Name</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.LastName)</dd>
+
+                        <dt class="col-sm-4 fw-semibold text-secondary">Email</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.Email)</dd>
+
+                        <dt class="col-sm-4 fw-semibold text-secondary">Address</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.Address)</dd>
+
+                        <dt class="col-sm-4 fw-semibold text-secondary">Seed Number</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.FarmerSeedNo)</dd>
+
+                        <dt class="col-sm-4 fw-semibold text-secondary">Phone Number</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.PhoneNumber)</dd>
+                    </dl>
+                </div>
+
+                <!-- Footer with Action Buttons -->
+                <div class="delete-footer d-flex justify-content-between">
+                    <form asp-action="Delete">
+                        <button type="submit" class="btn btn-danger-custom btn-custom">
+                            <i class="bi bi-trash-fill"></i> Confirm Delete
+                        </button>
+                    </form>
+                    <a class="btn btn-outline-secondary btn-custom" asp-action="Index">
+                        <i class="bi bi-arrow-left-circle"></i> Back to List
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

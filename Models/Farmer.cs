@@ -1,0 +1,19 @@
+﻿namespace AgricultureFarmer.Models
+{
+    public class Farmer
+    {
+        internal string Name;
+
+        public int Id { get; set; }
+
+        public string FirstName { get; set; }
+        public string LastName { get; set; }
+        public string Email { get; set; }
+
+        public string Address { get; set; }
+
+        public string FarmerSeedNo { get; set; }
+
+        public string PhoneNumber { get; set; }
+    }
+}

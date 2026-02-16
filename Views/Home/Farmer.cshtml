@@ -1,0 +1,156 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model FarmerAgriculture.Model.Farmers
+
+@{
+    ViewBag.Title = "Search Farmer by ID";
+    Layout = "~/Views/Shared/_Layout.cshtml"; // Optional layout
+}
+
+<style>
+    :root {
+        --primary-color: #1f77b4; /* D3 blue */
+        --accent-color: #ff7f0e; /* D3 orange */
+        --background: #f0f4f8;
+        --text-color: #222;
+        --card-bg: #ffffff;
+        --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    body {
+        background-color: var(--background);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: var(--text-color);
+    }
+
+    .background-video {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        z-index: -1;
+    }
+
+    .search-container {
+        max-width: 600px;
+        margin: 60px auto 30px auto;
+        padding: 35px;
+        background-color: var(--card-bg);
+        border-radius: 14px;
+        box-shadow: var(--card-shadow);
+    }
+
+        .search-container h2 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+    .form-control {
+        border-radius: 8px;
+        padding: 10px;
+    }
+
+    .btn-primary {
+        background-color: var(--primary-color);
+        border: none;
+        border-radius: 8px;
+        padding: 10px;
+        font-weight: bold;
+        transition: background-color 0.3s ease;
+    }
+
+        .btn-primary:hover {
+            background-color: #165a94;
+        }
+
+    .farmer-details {
+        margin: 30px auto;
+        max-width: 800px;
+        background-color: var(--card-bg);
+        padding: 30px;
+        border-radius: 14px;
+        box-shadow: var(--card-shadow);
+    }
+
+        .farmer-details h3 {
+            color: var(--accent-color);
+            margin-bottom: 20px;
+        }
+
+    dt {
+        font-weight: bold;
+        color: var(--primary-color);
+    }
+
+    dd {
+        margin-bottom: 15px;
+    }
+
+    .btn-outline-secondary {
+        border-radius: 6px;
+    }
+
+    .btn-link {
+        color: var(--primary-color);
+    }
+</style>
+<!-- ✅ Background video element -->
+<video autoplay loop muted class="background-video">
+    <source src="~/Videos/Nilu.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+</video>
+
+<div class="search-container">
+    <h2 class="text-center">🔍 Search Farmer</h2>
+
+    <form asp-action="Farmer" method="get">
+        <div class="form-group">
+            <label for="id">Enter Farmer ID:</label>
+            <input type="number" name="id" class="form-control" required placeholder="e.g. 101" />
+        </div>
+        <button type="submit" class="btn btn-primary mt-3 w-100">Search</button>
+    </form>
+</div>
+
+@if (Model != null && Model.Id != 0)
+{
+    <div class="farmer-details">
+        <h3>👨‍🌾 Farmer Details</h3>
+        <dl class="row">
+            <dt class="col-sm-4">ID</dt>
+            <dd class="col-sm-8">@Model.Id</dd>
+
+            <dt class="col-sm-4">First Name</dt>
+            <dd class="col-sm-8">@Model.FirstName</dd>
+
+            <dt class="col-sm-4">Last Name</dt>
+            <dd class="col-sm-8">@Model.LastName</dd>
+
+            <dt class="col-sm-4">Email</dt>
+            <dd class="col-sm-8">@Model.Email</dd>
+
+            <dt class="col-sm-4">Address</dt>
+            <dd class="col-sm-8">@Model.Address</dd>
+
+            <dt class="col-sm-4">Farmer Seed No</dt>
+            <dd class="col-sm-8">@Model.FarmerSeedNo</dd>
+
+            <dt class="col-sm-4">Phone Number</dt>
+            <dd class="col-sm-8">@Model.PhoneNumber</dd>
+        </dl>
+
+        <div class="mt-4">
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-outline-secondary me-3">✏️ Edit</a>
+            <a asp-action="Index" class="btn btn-link">← Back to List</a>
+        </div>
+    </div>
+}
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

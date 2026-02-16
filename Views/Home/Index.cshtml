@@ -1,0 +1,119 @@
+﻿@model IEnumerable<AgricultureFarmer.Models.Farmer>
+
+@{
+    ViewData["Title"] = "Welcome to Agriculture";
+}
+
+<style>
+    .hero-section {
+        position: relative;
+        height: 500px;
+        overflow: hidden;
+        color: white;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero-section video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        min-width: 100%;
+        min-height: 100%;
+        object-fit: cover;
+        z-index: 0;
+        filter: brightness(0.5);
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 1;
+        padding: 20px;
+        animation: fadeInDown 1s ease-out;
+    }
+
+    keyframes fadeInDown {
+        from {
+            opacity: 0;
+            transform: translateY(-30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .carousel-inner img {
+        border-radius: 20px;
+        max-height: 400px;
+        object-fit: cover;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+    }
+
+    .carousel-caption {
+        background: rgba(0, 0, 0, 0.5);
+        border-radius: 10px;
+        padding: 15px;
+    }
+
+    .section-intro {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .section-intro h2 {
+        color: #007bff;
+        font-weight: bold;
+    }
+
+    .section-intro p {
+        font-size: 1.1rem;
+        max-width: 700px;
+        margin: 0 auto;
+    }
+</style>
+
+<!-- Hero Section with Background Video -->
+<div class="hero-section">
+    <video autoplay muted loop playsinline>
+        <source src="~/Videos/Agriculture.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+    </video>
+    <div class="hero-content">
+        <h1 class="display-4 fw-bold"><i class="bi bi-tree-fill"></i> Welcome to Smart Agriculture</h1>
+        <p class="lead">Empowering farmers with technology 🌾🚜</p>
+    </div>
+</div>
+
+<!-- Carousel Section -->
+<div id="farmerCarousel" class="carousel slide mt-5 mb-4 container" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <!-- Your existing carousel items remain unchanged -->
+        <div class="carousel-item active">
+            <img src="~/Images/Agriculture-1920x600-1.webp" class="d-block w-100" alt="Farmer Field">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>Farming for the Future</h5>
+                <p>Supporting sustainable agriculture in rural communities.</p>
+            </div>
+        </div>
+        <!-- Add other carousel items here as-is -->
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#farmerCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#farmerCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<!-- Introduction Section -->
+<div class="section-intro">
+    <h2><i class="bi bi-info-circle-fill text-success"></i> About Our Platform</h2>
+    <p>
+        Our Mission Is To Digitize Agriculture And Uplift Farmer Lives By Giving Them Access To Reliable Data, Tools, And Community.
+        Join Us In Building A Smarter, Greener World!
+    </p>
+</div>

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AgricultureFarmer", "AgricultureFarmer.csproj", "{22AAAEA8-BCE8-4998-B848-3B12821003B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FarmerAgriculture", "..\FarmerAgriculture\FarmerAgriculture.csproj", "{7736342F-1AE4-4572-A2B1-F9FB9C4A839D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{22AAAEA8-BCE8-4998-B848-3B12821003B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22AAAEA8-BCE8-4998-B848-3B12821003B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22AAAEA8-BCE8-4998-B848-3B12821003B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22AAAEA8-BCE8-4998-B848-3B12821003B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7736342F-1AE4-4572-A2B1-F9FB9C4A839D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7736342F-1AE4-4572-A2B1-F9FB9C4A839D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7736342F-1AE4-4572-A2B1-F9FB9C4A839D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7736342F-1AE4-4572-A2B1-F9FB9C4A839D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {796A7ADD-48C5-427C-B6E9-1B238C3A29F2}
+	EndGlobalSection
+EndGlobal

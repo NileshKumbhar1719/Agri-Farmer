@@ -1,0 +1,131 @@
+﻿@model FarmerAgriculture.Model.Farmers
+
+@{
+    ViewData["Title"] = "Edit";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    body {
+        background: linear-gradient(to right, #fdfbfb, #ebedee);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .form-label {
+        font-weight: 600;
+        color: #34495e;
+    }
+
+    .form-control {
+        border-radius: 10px;
+        box-shadow: inset 1px 1px 5px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease-in-out;
+    }
+
+        .form-control:focus {
+            box-shadow: 0 0 5px rgba(41, 128, 185, 0.6);
+            border-color: #2980b9;
+        }
+
+    .card {
+        background: linear-gradient(145deg, #ffffff, #f4f4f4);
+        border-radius: 20px;
+        border: none;
+        box-shadow: 5px 5px 15px #d1d1d1, -5px -5px 15px #ffffff;
+    }
+
+    .btn-primary {
+        background: linear-gradient(to right, #1f77b4, #2ca02c);
+        border: none;
+        border-radius: 12px;
+        font-weight: bold;
+        box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.2);
+        transition: background 0.3s ease-in-out;
+    }
+
+        .btn-primary:hover {
+            background: linear-gradient(to right, #12538a, #1f772c);
+        }
+
+    .btn-outline-secondary {
+        border-radius: 12px;
+        font-weight: bold;
+        color: #6c757d;
+    }
+
+    h2 {
+        color: #2c3e50;
+    }
+
+    .alert-danger {
+        border-radius: 10px;
+    }
+</style>
+
+<div class="container py-5">
+    <h2 class="mb-4 fw-bold text-primary"><i class="bi bi-pencil-square"></i> Edit Farmer Details</h2>
+
+    <div class="card p-4">
+        <form asp-action="Edit" novalidate>
+            <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <label asp-for="Id" class="form-label">Farmer ID</label>
+                    <input asp-for="Id" class="form-control bg-light" readonly />
+                    <span asp-validation-for="Id" class="text-danger small"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label asp-for="FirstName" class="form-label">First Name</label>
+                    <input asp-for="FirstName" class="form-control" />
+                    <span asp-validation-for="FirstName" class="text-danger small"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label asp-for="LastName" class="form-label">Last Name</label>
+                    <input asp-for="LastName" class="form-control" />
+                    <span asp-validation-for="LastName" class="text-danger small"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label asp-for="Email" class="form-label">Email Address</label>
+                    <input asp-for="Email" class="form-control" />
+                    <span asp-validation-for="Email" class="text-danger small"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label asp-for="Address" class="form-label">Home Address</label>
+                    <input asp-for="Address" class="form-control" />
+                    <span asp-validation-for="Address" class="text-danger small"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label asp-for="FarmerSeedNo" class="form-label">Seed Number</label>
+                    <input asp-for="FarmerSeedNo" class="form-control" />
+                    <span asp-validation-for="FarmerSeedNo" class="text-danger small"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label asp-for="PhoneNumber" class="form-label">Phone Number</label>
+                    <input asp-for="PhoneNumber" class="form-control" />
+                    <span asp-validation-for="PhoneNumber" class="text-danger small"></span>
+                </div>
+            </div>
+
+            <div class="mt-5 d-flex justify-content-end gap-3">
+                <a asp-action="Index" class="btn btn-outline-secondary">
+                    <i class="bi bi-arrow-left-circle"></i> Cancel
+                </a>
+                <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-save2-fill"></i> Save Changes
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}
+

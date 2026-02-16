@@ -1,0 +1,146 @@
+﻿@model IEnumerable<FarmerAgriculture.Model.Farmers>
+@{
+    ViewData["Title"] = "Farmer List";
+}
+
+<style>
+    body {
+        background: #f0f2f5;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .background-video {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        z-index: -1;
+        
+
+    {
+        font-size: 2rem;
+        color: #2c3e50;
+    }
+
+    .btn-success {
+        background: linear-gradient(to right, #00b09b, #96c93d);
+        border: none;
+        font-weight: 600;
+        border-radius: 10px;
+    }
+
+    .btn-outline-warning, .btn-outline-info, .btn-outline-danger {
+        font-weight: 600;
+        border-radius: 10px;
+    }
+
+    .card {
+        border-radius: 15px;
+        background: #e0e5ec;
+        box-shadow: 8px 8px 16px #babecc, -8px -8px 16px #ffffff;
+        transition: 0.3s ease-in-out;
+    }
+
+        .card:hover {
+            box-shadow: 12px 12px 24px #babecc, -12px -12px 24px #ffffff;
+        }
+
+    .table {
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    thead {
+        background: linear-gradient(to right, #4b79a1, #283e51);
+        color: #ffffff;
+    }
+
+    .table th, .table td {
+        text-align: center;
+        vertical-align: middle;
+    }
+
+    .table-hover tbody tr:hover {
+        background-color: #f5f5f5;
+    }
+
+    .alert-success {
+        border-left: 6px solid #28a745;
+        border-radius: 8px;
+    }
+</style>
+<!-- ✅ Background video element -->
+<video autoplay loop muted class="background-video">
+    <source src="~/Videos/Agriculture.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+</video>
+
+
+<div class="container py-5">
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="text-primary fw-bold">🌾🌿👨‍🌾 Farmer Record 🚜</h2>
+        <a class="btn btn-success shadow" asp-action="Create">
+            <i class="bi bi-plus-circle me-1"></i> Create New
+        </a>
+    </div>
+
+    <!-- Alert Messages -->
+    @foreach (var key in new[] { "insert_mesaage", "Update_mesaage", "Delete_mesaage" })
+    {
+        if (TempData[key] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show" role="alert">
+                <strong>Success:</strong> @TempData[key]
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+    }
+
+    <!-- Data Table -->
+    <div class="card shadow-sm border-0">
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover align-middle mb-0">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Address</th>
+                            <th>Seed No</th>
+                            <th>Phone</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td>@item.Id</td>
+                                <td><strong>@item.FirstName @item.LastName</strong></td>
+                                <td>@item.Email</td>
+                                <td>@item.Address</td>
+                                <td>@item.FarmerSeedNo</td>
+                                <td>@item.PhoneNumber</td>
+                                <td>
+                                    <a class="btn btn-sm btn-outline-warning me-1" asp-action="Edit" asp-route-id="@item.Id">
+                                        <i class="bi bi-pencil-square me-1"></i> Update
+                                    </a>
+                                    <a class="btn btn-sm btn-outline-info me-1" asp-action="Details" asp-route-id="@item.Id">
+                                        <i class="bi bi-eye-fill me-1"></i> Details
+                                    </a>
+                                    <a class="btn btn-sm btn-outline-danger" asp-action="Delete" asp-route-id="@item.Id">
+                                        <i class="bi bi-trash-fill me-1"></i> Delete
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
